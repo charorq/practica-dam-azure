@@ -219,16 +219,19 @@ def ingestar_carpeta(ruta_carpeta: str):
     if not container_client.exists():
         container_client.create_container()
 
+    # Consultar qué archivos ya existen en Blob Storage para no repetirlos
+    ya_subidas = set(container_client.list_blob_names())
+
     extensiones = {".jpg", ".jpeg", ".png", ".webp"}
     archivos = [
         f for f in path_carpeta.iterdir()
-        if f.is_file() and f.suffix.lower() in extensiones
+        if f.is_file() and f.suffix.lower() in extensiones and f.name not in ya_subidas
     ]
 
     if not archivos:
-        print(f"[AVISO] No hay imágenes en '{path_carpeta}'.")
+        print("[INFO] No hay imágenes nuevas en la carpeta; todas están ya indexadas en Azure.")
         return
-
+    
     documentos = []
     for ruta in archivos:
         print(f"Procesando: {ruta.name} ...")

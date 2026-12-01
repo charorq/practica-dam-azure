@@ -1,0 +1,12 @@
+Esta carpeta trae 12 fotografias de vehiculos en formato JPG, con licencia libre
+(autores y licencias en CREDITOS.txt). Se pueden sustituir o ampliar:
+
+- Fotos propias o con licencia que permita su uso (por ejemplo, las de bancos
+  de imagenes libres como Pexels o Unsplash; conviene revisar su licencia).
+- Nombres sin espacios ni tildes: coche-rojo-ciudad.jpg, furgoneta-amarilla-personas.jpg
+  (el nombre sin extension sera el identificador en la tabla t_imagen).
+- Conviene que haya variedad para que las consultas tengan sentido: colores
+  distintos, interior y exterior, con y sin personas, con y sin animales.
+- Evita fotos donde se reconozca a personas que no hayan dado su permiso y
+  matriculas reales legibles (en dos de las fotos incluidas se han pixelado caras).
+- Tamano maximo recomendado: unos pocos MB por foto.

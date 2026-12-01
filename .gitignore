@@ -1,0 +1,16 @@
+# Terraform local state y plugins
+terraform/.terraform/
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/.terraform.lock.hcl
+
+# Credenciales y entorno local (usar .env.example como plantilla)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+env/
